@@ -1,0 +1,55 @@
+{
+"frames": {
+	"body11.png": {
+		"frame": {"x":0, "y":663, "w":319, "h":325},
+		"spriteSourceSize": {"x":0,"y":0,"w":319,"h":325},
+		"sourceSize": {"w":319,"h":325}
+	},
+	"body12.png": {
+		"frame": {"x":0, "y":336, "w":319, "h":325},
+		"spriteSourceSize": {"x":0,"y":0,"w":319,"h":325},
+		"sourceSize": {"w":319,"h":325}
+	},
+	"body21.png": {
+		"frame": {"x":0, "y":0, "w":319, "h":334},
+		"spriteSourceSize": {"x":0,"y":0,"w":319,"h":334},
+		"sourceSize": {"w":319,"h":334}
+	},
+	"body22.png": {
+		"frame": {"x":321, "y":0, "w":319, "h":334},
+		"spriteSourceSize": {"x":0,"y":0,"w":319,"h":334},
+		"sourceSize": {"w":319,"h":334}
+	},
+	"ear.png": {
+		"frame": {"x":601, "y":538, "w":106, "h":267},
+		"spriteSourceSize": {"x":0,"y":0,"w":106,"h":267},
+		"sourceSize": {"w":106,"h":267}
+	},
+	"glasses1.png": {
+		"frame": {"x":321, "y":336, "w":281, "h":108},
+		"spriteSourceSize": {"x":0,"y":0,"w":281,"h":108},
+		"sourceSize": {"w":281,"h":108}
+	},
+	"glasses2.png": {
+		"frame": {"x":601, "y":446, "w":231, "h":90},
+		"spriteSourceSize": {"x":0,"y":0,"w":231,"h":90},
+		"sourceSize": {"w":231,"h":90}
+	},
+	"head1.png": {
+		"frame": {"x":321, "y":446, "w":278, "h":256},
+		"spriteSourceSize": {"x":0,"y":0,"w":278,"h":256},
+		"sourceSize": {"w":278,"h":256}
+	},
+	"head2.png": {
+		"frame": {"x":321, "y":704, "w":278, "h":264},
+		"spriteSourceSize": {"x":0,"y":0,"w":278,"h":264},
+		"sourceSize": {"w":278,"h":264}
+	}
+
+},
+"meta": {
+	"image": "char5.png",
+	"size": {"w": 1024, "h": 1024},
+	"scale": "1"
+}
+}

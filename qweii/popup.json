@@ -1,0 +1,35 @@
+{
+"frames": {
+	"btnnext1.png": {
+		"frame": {"x":0, "y":191, "w":138, "h":136},
+		"spriteSourceSize": {"x":0,"y":0,"w":138,"h":136},
+		"sourceSize": {"w":138,"h":136}
+	},
+	"btnnext2.png": {
+		"frame": {"x":0, "y":329, "w":138, "h":136},
+		"spriteSourceSize": {"x":0,"y":0,"w":138,"h":136},
+		"sourceSize": {"w":138,"h":136}
+	},
+	"star1.png": {
+		"frame": {"x":140, "y":191, "w":118, "h":125},
+		"spriteSourceSize": {"x":0,"y":0,"w":118,"h":125},
+		"sourceSize": {"w":118,"h":125}
+	},
+	"star2.png": {
+		"frame": {"x":140, "y":318, "w":118, "h":125},
+		"spriteSourceSize": {"x":0,"y":0,"w":118,"h":125},
+		"sourceSize": {"w":118,"h":125}
+	},
+	"txt.png": {
+		"frame": {"x":0, "y":0, "w":691, "h":189},
+		"spriteSourceSize": {"x":0,"y":0,"w":691,"h":189},
+		"sourceSize": {"w":691,"h":189}
+	}
+
+},
+"meta": {
+	"image": "popup.png",
+	"size": {"w": 1024, "h": 512},
+	"scale": "1"
+}
+}

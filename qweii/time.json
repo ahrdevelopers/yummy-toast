@@ -1,0 +1,30 @@
+{
+"frames": {
+	"bar1.png": {
+		"frame": {"x":0, "y":0, "w":511, "h":35},
+		"spriteSourceSize": {"x":0,"y":0,"w":511,"h":35},
+		"sourceSize": {"w":511,"h":35}
+	},
+	"bar2.png": {
+		"frame": {"x":0, "y":37, "w":496, "h":18},
+		"spriteSourceSize": {"x":0,"y":0,"w":496,"h":18},
+		"sourceSize": {"w":496,"h":18}
+	},
+	"star1.png": {
+		"frame": {"x":513, "y":0, "w":45, "h":47},
+		"spriteSourceSize": {"x":0,"y":0,"w":45,"h":47},
+		"sourceSize": {"w":45,"h":47}
+	},
+	"star2.png": {
+		"frame": {"x":560, "y":0, "w":45, "h":47},
+		"spriteSourceSize": {"x":0,"y":0,"w":45,"h":47},
+		"sourceSize": {"w":45,"h":47}
+	}
+
+},
+"meta": {
+	"image": "time.png",
+	"size": {"w": 1024, "h": 64},
+	"scale": "1"
+}
+}

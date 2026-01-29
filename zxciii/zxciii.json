@@ -1,0 +1,130 @@
+{
+"frames": {
+	"bar1.png": {
+		"frame": {"x":455, "y":982, "w":106, "h":35},
+		"spriteSourceSize": {"x":0,"y":0,"w":106,"h":35},
+		"sourceSize": {"w":106,"h":35}
+	},
+	"bar2.png": {
+		"frame": {"x":213, "y":695, "w":91, "h":18},
+		"spriteSourceSize": {"x":0,"y":0,"w":91,"h":18},
+		"sourceSize": {"w":91,"h":18}
+	},
+	"box.png": {
+		"frame": {"x":732, "y":852, "w":110, "h":144},
+		"spriteSourceSize": {"x":0,"y":0,"w":110,"h":144},
+		"sourceSize": {"w":110,"h":144}
+	},
+	"box1.png": {
+		"frame": {"x":455, "y":903, "w":135, "h":77},
+		"spriteSourceSize": {"x":0,"y":0,"w":135,"h":77},
+		"sourceSize": {"w":135,"h":77}
+	},
+	"box2.png": {
+		"frame": {"x":313, "y":916, "w":140, "h":78},
+		"spriteSourceSize": {"x":0,"y":0,"w":140,"h":78},
+		"sourceSize": {"w":140,"h":78}
+	},
+	"box3.png": {
+		"frame": {"x":0, "y":940, "w":147, "h":76},
+		"spriteSourceSize": {"x":0,"y":0,"w":147,"h":76},
+		"sourceSize": {"w":147,"h":76}
+	},
+	"bread1.png": {
+		"frame": {"x":732, "y":710, "w":123, "h":140},
+		"spriteSourceSize": {"x":0,"y":0,"w":123,"h":140},
+		"sourceSize": {"w":123,"h":140}
+	},
+	"bread2.png": {
+		"frame": {"x":607, "y":710, "w":123, "h":140},
+		"spriteSourceSize": {"x":0,"y":0,"w":123,"h":140},
+		"sourceSize": {"w":123,"h":140}
+	},
+	"bread3.png": {
+		"frame": {"x":607, "y":852, "w":123, "h":140},
+		"spriteSourceSize": {"x":0,"y":0,"w":123,"h":140},
+		"sourceSize": {"w":123,"h":140}
+	},
+	"bubble1.png": {
+		"frame": {"x":695, "y":370, "w":664, "h":338},
+		"spriteSourceSize": {"x":0,"y":0,"w":664,"h":338},
+		"sourceSize": {"w":664,"h":338}
+	},
+	"bubble2.png": {
+		"frame": {"x":0, "y":370, "w":693, "h":323},
+		"spriteSourceSize": {"x":0,"y":0,"w":693,"h":323},
+		"sourceSize": {"w":693,"h":323}
+	},
+	"butter.png": {
+		"frame": {"x":0, "y":0, "w":737, "h":368},
+		"spriteSourceSize": {"x":0,"y":0,"w":737,"h":368},
+		"sourceSize": {"w":737,"h":368}
+	},
+	"egg.png": {
+		"frame": {"x":158, "y":916, "w":153, "h":100},
+		"spriteSourceSize": {"x":0,"y":0,"w":153,"h":100},
+		"sourceSize": {"w":153,"h":100}
+	},
+	"egg1.png": {
+		"frame": {"x":469, "y":710, "w":136, "h":191},
+		"spriteSourceSize": {"x":0,"y":0,"w":136,"h":191},
+		"sourceSize": {"w":136,"h":191}
+	},
+	"egg2.png": {
+		"frame": {"x":739, "y":99, "w":105, "h":99},
+		"spriteSourceSize": {"x":0,"y":0,"w":105,"h":99},
+		"sourceSize": {"w":105,"h":99}
+	},
+	"egg3.png": {
+		"frame": {"x":739, "y":0, "w":105, "h":97},
+		"spriteSourceSize": {"x":0,"y":0,"w":105,"h":97},
+		"sourceSize": {"w":105,"h":97}
+	},
+	"meat1.png": {
+		"frame": {"x":844, "y":852, "w":78, "h":106},
+		"spriteSourceSize": {"x":0,"y":0,"w":78,"h":106},
+		"sourceSize": {"w":78,"h":106}
+	},
+	"meat2.png": {
+		"frame": {"x":825, "y":200, "w":80, "h":105},
+		"spriteSourceSize": {"x":0,"y":0,"w":80,"h":105},
+		"sourceSize": {"w":80,"h":105}
+	},
+	"meat3.png": {
+		"frame": {"x":739, "y":200, "w":84, "h":108},
+		"spriteSourceSize": {"x":0,"y":0,"w":84,"h":108},
+		"sourceSize": {"w":84,"h":108}
+	},
+	"plate1.png": {
+		"frame": {"x":159, "y":800, "w":156, "h":114},
+		"spriteSourceSize": {"x":0,"y":0,"w":156,"h":114},
+		"sourceSize": {"w":156,"h":114}
+	},
+	"plate2.png": {
+		"frame": {"x":0, "y":912, "w":156, "h":26},
+		"spriteSourceSize": {"x":0,"y":0,"w":156,"h":26},
+		"sourceSize": {"w":156,"h":26}
+	},
+	"plate3.png": {
+		"frame": {"x":0, "y":800, "w":157, "h":110},
+		"spriteSourceSize": {"x":0,"y":0,"w":157,"h":110},
+		"sourceSize": {"w":157,"h":110}
+	},
+	"scrapper.png": {
+		"frame": {"x":0, "y":710, "w":211, "h":88},
+		"spriteSourceSize": {"x":0,"y":0,"w":211,"h":88},
+		"sourceSize": {"w":211,"h":88}
+	},
+	"trash.png": {
+		"frame": {"x":317, "y":695, "w":150, "h":185},
+		"spriteSourceSize": {"x":0,"y":0,"w":150,"h":185},
+		"sourceSize": {"w":150,"h":185}
+	}
+
+},
+"meta": {
+	"image": "zxciii.png",
+	"size": {"w": 2048, "h": 1024},
+	"scale": "1"
+}
+}

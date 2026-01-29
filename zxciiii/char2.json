@@ -1,0 +1,50 @@
+{
+"frames": {
+	"body11.png": {
+		"frame": {"x":405, "y":389, "w":403, "h":390},
+		"spriteSourceSize": {"x":0,"y":0,"w":403,"h":390},
+		"sourceSize": {"w":403,"h":390}
+	},
+	"body12.png": {
+		"frame": {"x":0, "y":0, "w":403, "h":390},
+		"spriteSourceSize": {"x":0,"y":0,"w":403,"h":390},
+		"sourceSize": {"w":403,"h":390}
+	},
+	"body21.png": {
+		"frame": {"x":0, "y":392, "w":403, "h":387},
+		"spriteSourceSize": {"x":0,"y":0,"w":403,"h":387},
+		"sourceSize": {"w":403,"h":387}
+	},
+	"body22.png": {
+		"frame": {"x":405, "y":0, "w":403, "h":387},
+		"spriteSourceSize": {"x":0,"y":0,"w":403,"h":387},
+		"sourceSize": {"w":403,"h":387}
+	},
+	"hair.png": {
+		"frame": {"x":810, "y":621, "w":307, "h":253},
+		"spriteSourceSize": {"x":0,"y":0,"w":307,"h":253},
+		"sourceSize": {"w":307,"h":253}
+	},
+	"head1.png": {
+		"frame": {"x":810, "y":278, "w":312, "h":341},
+		"spriteSourceSize": {"x":0,"y":0,"w":312,"h":341},
+		"sourceSize": {"w":312,"h":341}
+	},
+	"head2.png": {
+		"frame": {"x":810, "y":0, "w":312, "h":276},
+		"spriteSourceSize": {"x":0,"y":0,"w":312,"h":276},
+		"sourceSize": {"w":312,"h":276}
+	},
+	"tail.png": {
+		"frame": {"x":1119, "y":621, "w":220, "h":335},
+		"spriteSourceSize": {"x":0,"y":0,"w":220,"h":335},
+		"sourceSize": {"w":220,"h":335}
+	}
+
+},
+"meta": {
+	"image": "char2.png",
+	"size": {"w": 2048, "h": 1024},
+	"scale": "1"
+}
+}
